@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Atelier Leather | The Art of Craftsmanship</title>
+
+    <meta name="description" content="Explore the art of luxury leather craftsmanship through an immersive interactive 3D experience.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <a href="#home" class="brand">
+            ATELIER <span>LEATHER</span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#craftsmanship">Craftsmanship</a>
+            <a href="#materials">Materials</a>
+            <a href="#details">Details</a>
+        </nav>
+
+        <a href="#craftsmanship" class="header-link">
+            EXPLORE THE CRAFT
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- ======================================
+             HERO SECTION
+        ======================================= -->
+        <section class="hero-section" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">THE ART OF LEATHER CRAFT</p>
+
+                <h1>
+                    Every Detail.<br>
+                    <span>Crafted to Perfection.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover the journey of fine leather craftsmanship,
+                    where traditional techniques meet timeless design.
+                </p>
+
+                <a href="#craftsmanship" class="primary-button">
+                    DISCOVER THE PROCESS
+                </a>
+
+            </div>
+
+
+            <div class="hero-3d">
+
+                <div id="scene-container"></div>
+
+                <div class="scene-label">
+                    <span class="live-dot"></span>
+                    INTERACTIVE 3D EXPERIENCE
+                </div>
+
+                <div class="scene-controls">
+
+                    <button id="rotate-button" type="button">
+                        ROTATE
+                    </button>
+
+                    <button id="explode-button" type="button">
+                        EXPLORE PARTS
+                    </button>
+
+                    <button id="open-bag-button" type="button">
+                        OPEN / CLOSE BAG
+                    </button>
+
+                    <button id="reset-button" type="button">
+                        RESET VIEW
+                    </button>
+
+                </div>
+
+                <p class="drag-hint">
+                    DRAG TO ROTATE · SCROLL TO EXPLORE
+                </p>
+
+            </div>
+
+
+            <div class="hero-bottom">
+                <span>01 / THE BEGINNING</span>
+                <span>AN INDEPENDENT LEATHER CRAFT EXPERIENCE</span>
+            </div>
+
+        </section>
+
+
+
+        <!-- ======================================
+            CRAFTSMANSHIP INTRODUCTION
+        ======================================= -->
+        <section class="intro-section craftsmanship-intro" id="craftsmanship">
+
+            <div class="craft-intro-content">
+
+                <p class="eyebrow">
+                    THE ARTISAN'S JOURNEY · 01
+                </p>
+
+                <h2>
+                    Beyond the Material.<br>
+                    <span>Into the Art of Making.</span>
+                </h2>
+
+                <p class="craft-intro-description">
+                    Exceptional leather craftsmanship is a journey of
+                    thoughtful decisions and precise techniques. From
+                    selecting the hide to the final hand-finished edge,
+                    every stage contributes to the character of the creation.
+                </p>
+
+                <div class="craft-intro-footer">
+                    <span>TRADITIONAL TECHNIQUES</span>
+                    <span>TIMELESS DESIGN</span>
+                    <span>ATTENTION TO DETAIL</span>
+                </div>
+
+            </div>
+
+
+            <div class="craft-intro-visual">
+
+                <div class="craft-intro-image"></div>
+
+                <div class="craft-intro-image-overlay">
+
+                    <span>THE HUMAN TOUCH</span>
+
+                    <h3>
+                        Made by Hand.<br>
+                        Defined by Detail.
+                    </h3>
+
+                </div>
+
+                <div class="craft-intro-image-caption">
+                    <span>THE ART OF LEATHER CRAFT</span>
+                    <span>01 — 04</span>
+                </div>
+
+            </div>
+
+
+            <div class="craft-intro-side">
+
+                <span class="craft-large-number">01</span>
+
+                <p>
+                    THE PROCESS<br>
+                    OF CREATION
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ======================================
+             MATERIAL SELECTION SECTION
+        ======================================= -->
+        <section class="story-section material-section" id="materials">
+
+            <div class="story-content">
+
+                <p class="eyebrow">
+                    01 — MATERIAL SELECTION
+                </p>
+
+                <h2>
+                    The Beginning<br>
+                    <span>of Something Timeless.</span>
+                </h2>
+
+                <p>
+                    Every creation begins with the careful selection of leather.
+                    Its natural grain, texture, thickness and flexibility influence
+                    the character, durability and appearance of the finished piece.
+                </p>
+
+                <div class="craft-process-meta">
+
+                    <span>01 / 04</span>
+                    <span>SELECTING THE MATERIAL</span>
+
+                </div>
+
+                <span class="step-number">01</span>
+
+            </div>
+
+
+            <div class="story-visual material-visual">
+
+                <div class="material-image-overlay">
+
+                    <span>THE CHARACTER OF LEATHER</span>
+
+                    <h3>
+                        Beauty in<br>
+                        Every Grain.
+                    </h3>
+
+                </div>
+
+
+                <div class="material-visual-caption">
+
+                    <span>TEXTURE · CHARACTER · QUALITY</span>
+                    <span>01</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+            PATTERN & CUTTING SECTION
+        ======================================= -->
+        <section class="story-section cutting-section">
+
+            <div class="story-visual cutting-visual">
+
+                <div class="cutting-image-overlay">
+
+                    <span>THE ART OF PRECISION</span>
+
+                    <h3>
+                        Measured<br>
+                        to Perfection.
+                    </h3>
+
+                </div>
+
+                <div class="cutting-visual-caption">
+
+                    <span>DESIGN · MEASUREMENT · PRECISION</span>
+                    <span>02</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="story-content">
+
+                <p class="eyebrow">
+                    02 — PATTERN & CUTTING
+                </p>
+
+                <h2>
+                    Precision in<br>
+                    <span>Every Cut.</span>
+                </h2>
+
+                <p>
+                    Each leather component begins with a carefully prepared pattern.
+                    Measurements are transferred onto the material before the panels
+                    are cut with accuracy, consistency and attention to detail.
+                </p>
+
+                <div class="craft-process-meta">
+
+                    <span>02 / 04</span>
+                    <span>SHAPING THE DESIGN</span>
+
+                </div>
+
+                <span class="step-number">02</span>
+
+            </div>
+
+        </section>
+
+            <!-- ======================================
+                HAND STITCHING SECTION
+            ======================================= -->
+            <section class="story-section stitching-section">
+
+                <div class="story-content">
+
+                    <p class="eyebrow">
+                        03 — HAND STITCHING
+                    </p>
+
+                    <h2>
+                        Strength Lies<br>
+                        <span>in Every Stitch.</span>
+                    </h2>
+
+                    <p>
+                        Stitching brings individual leather panels together.
+                        Each stitch is carefully positioned with consistent
+                        spacing and thread tension, creating strong seams
+                        while adding a distinctive handcrafted character.
+                    </p>
+
+                    <div class="craft-process-meta">
+
+                        <span>03 / 04</span>
+                        <span>THE ART OF STITCHING</span>
+
+                    </div>
+
+                    <span class="step-number">03</span>
+
+                </div>
+
+
+                <div class="story-visual stitching-visual">
+
+                    <div class="stitching-image-overlay">
+
+                        <span>THE HUMAN TOUCH</span>
+
+                        <h3>
+                            Every Stitch<br>
+                            Tells a Story.
+                        </h3>
+
+                    </div>
+
+                    <div class="stitching-visual-caption">
+
+                        <span>THREAD · PRECISION · CRAFT</span>
+                        <span>03</span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+        <!-- ======================================
+            FINAL DETAILS — STAGE 04/04
+        ======================================= -->
+        <section class="details-section premium-details-section" id="details">
+
+            <div class="details-heading">
+
+                <p class="eyebrow">
+                    04 — THE FINAL DETAILS
+                </p>
+
+                <h2>
+                    Excellence Lives<br>
+                    <span>in Every Detail.</span>
+                </h2>
+
+                <p class="details-description">
+                    The final stage brings every element together.
+                    Carefully selected hardware, refined edges and
+                    detailed inspection transform individual components
+                    into a beautifully finished creation.
+                </p>
+
+                <div class="craft-process-meta">
+                    <span>04 / 04</span>
+                    <span>THE ART OF PERFECTION</span>
+                </div>
+
+            </div>
+
+
+            <div class="details-grid">
+
+                <!-- HARDWARE -->
+                <article class="premium-detail-card hardware-card">
+
+                    <div class="detail-card-top">
+                        <span class="detail-number">01</span>
+                        <span class="detail-category">METALWORK</span>
+                    </div>
+
+                    <div class="detail-card-content">
+
+                        <span class="detail-card-label">
+                            THE FINISHING TOUCH
+                        </span>
+
+                        <h3>
+                            Hardware &<br>
+                            Accessories.
+                        </h3>
+
+                        <p>
+                            Metal fittings, clasps, buckles and decorative
+                            elements are carefully selected and positioned
+                            to complement the design.
+                        </p>
+
+                    </div>
+
+                    <span class="detail-card-index">01</span>
+
+                </article>
+
+
+                <!-- EDGE FINISHING -->
+                <article class="premium-detail-card edge-card">
+
+                    <div class="detail-card-top">
+                        <span class="detail-number">02</span>
+                        <span class="detail-category">EDGE CRAFT</span>
+                    </div>
+
+                    <div class="detail-card-content">
+
+                        <span class="detail-card-label">
+                            THE ART OF REFINEMENT
+                        </span>
+
+                        <h3>
+                            Edge<br>
+                            Finishing.
+                        </h3>
+
+                        <p>
+                            Exposed leather edges are carefully smoothed,
+                            treated and finished to create a clean,
+                            consistent and refined appearance.
+                        </p>
+
+                    </div>
+
+                    <span class="detail-card-index">02</span>
+
+                </article>
+
+
+                <!-- FINAL INSPECTION -->
+                <article class="premium-detail-card inspection-card">
+
+                    <div class="detail-card-top">
+                        <span class="detail-number">03</span>
+                        <span class="detail-category">QUALITY CONTROL</span>
+                    </div>
+
+                    <div class="detail-card-content">
+
+                        <span class="detail-card-label">
+                            NOTHING OVERLOOKED
+                        </span>
+
+                        <h3>
+                            Final<br>
+                            Inspection.
+                        </h3>
+
+                        <p>
+                            Every seam, fitting, surface and finishing
+                            detail is reviewed to ensure quality,
+                            consistency and attention to detail.
+                        </p>
+
+                    </div>
+
+                    <span class="detail-card-index">03</span>
+
+                </article>
+
+            </div>
+
+
+            <div class="details-bottom-line">
+                <span>CRAFTED WITH PRECISION</span>
+                <span>FINISHED WITH PURPOSE</span>
+                <span>ATELIER LEATHER</span>
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             FINAL SECTION
+        ======================================= -->
+        <section class="final-section">
+
+            <p class="eyebrow">
+                THE ART OF MAKING
+            </p>
+
+            <h2>
+                Crafted with Patience.<br>
+                Made to Be Remembered.
+            </h2>
+
+            <a href="#home" class="primary-button">
+                BACK TO BEGINNING
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ======================================
+         FOOTER
+    ======================================= -->
+    <footer>
+
+        <div class="footer-brand">
+            ATELIER LEATHER
+        </div>
+
+        <p>
+            An independent educational experience exploring
+            leather craftsmanship and design.
+        </p>
+
+        <span>© 2026 ATELIER LEATHER</span>
+
+    </footer>
+
+
+    <!-- THREE.JS APPLICATION -->
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+
+</html>
